@@ -104,8 +104,4 @@ The blue/green/red model colours and the original ROC, calibration, DCA, impact 
 
 The individual-level clinical and RT-qPCR data are not publicly available because of participant privacy. Requests should be directed to the corresponding author through the manuscript contact details. Access requires prior approval from the ethics committee of the authors' institution. No approval identifier, review timetable or guarantee of release is asserted here.
 
-This code package covers the Fig. 4 model workflow only. It is not the availability statement for unrelated sequencing or mechanistic datasets, and it does not claim to reproduce the earlier 70:30 split analysis.
-
-## 中文说明
-
-本包供审稿人检查 Fig. 4 的建模代码和运行流程。模拟数据独立随机生成，不包含患者记录，不是对真实数据打乱、加噪或重新编码，也没有使用真实模型系数反推样本。快速模式用于程序检查；完整模式采用主 bootstrap 1000次、两阶段区间外层2000次×内层100次。所有演示结果均明确标注为模拟结果，不能用于核实论文具体数值。真实患者数据的获取须先获得作者所在单位伦理委员会审批。
+This code package covers the Fig. 4 model workflow only. 
