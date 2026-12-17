@@ -1,0 +1,10 @@
+variable,type,definition,timing,simulation_note
+participant_index,character,Artificial row identifier,not applicable,Generated SIM identifiers; no mapping to study participants
+remission,binary integer,One-year remission outcome: 1=remission and 0=non-remission,one year,Random Bernoulli outcome; event count not fixed
+post_ISSI2,continuous,Analysis-ready post-SIIT ISSI-2,post-SIIT,Arbitrary log-normal distribution
+baseline_BMI,continuous,Baseline body mass index,baseline,Arbitrary normal distribution
+Age,continuous,Age in years,baseline,Arbitrary normal distribution
+Gender_code2,binary integer,1=original sex code 2; 0=original sex code 1,baseline,Abstract coding; no male/female labels inferred
+baseline_HbA1c,continuous,Baseline HbA1c,baseline,Arbitrary normal distribution
+pre_miR_502_3p,continuous,Baseline miR-502-3p on the analysis input scale,baseline,Arbitrary numerical scale; no PCR Ct values used
+
